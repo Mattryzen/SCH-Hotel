@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infos pratiques &amp; contact – SCH Hôtel</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy&family=Source+Sans+3:wght@400;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="entete">
+        <div class="conteneur">
+            <a href="#" class="logo">
+                <span class="logo-losange"><span></span><span></span><span></span><span></span></span>
+                <span class="logo-texte">
+                    <span class="logo-nom">SCH</span>
+                    <span>HÔTEL <span class="logo-etoiles">★★★</span></span>
+                    <span>BOURG-EN-BRESSE</span>
+                </span>
+            </a>
+
+            <input type="checkbox" id="case-menu" class="case-menu">
+
+            <nav class="menu">
+                <a href="#">Accueil</a>
+                <a href="#">Chambres</a>
+                <a href="infos-pratiques.html" class="actif">Infos &amp; contact</a>
+                <a href="#">Découvrir Bourg</a>
+                <a href="#">Avis</a>
+            </nav>
+
+            <div class="actions">
+                <span class="langue">FR</span>
+                <label for="case-menu" class="bouton-menu">Menu</label>
+                <a href="#" class="bouton bouton-reserver">Réserver</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="conteneur contenu">
+        <h1>Infos pratiques &amp; contact</h1>
+
+        <div class="ligne-adresse">
+            <section class="carte-bloc">
+                <h2>Adresse et coordonnées</h2>
+                <address>
+                    SCH Hôtel<br>
+                    12 rue de l’Exemple<br>
+                    01000 Bourg-en-Bresse<br>
+                    Téléphone : 04 65 71 00 00<br>
+                    E-mail : contact@sch-hotel.example
+                </address>
+            </section>
+
+            <iframe class="plan" title="Carte de Bourg-en-Bresse"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=5.200%2C46.190%2C5.250%2C46.220&amp;layer=mapnik"></iframe>
+        </div>
+
+        <div class="ligne-services">
+            <section class="carte-bloc">
+                <h2>Parking</h2>
+                <p>Parking gratuit réservé aux clients.</p>
+            </section>
+            <section class="carte-bloc">
+                <h2>Horaires</h2>
+                <p>Arrivée dès 15 h, départ avant 11 h.</p>
+            </section>
+            <section class="carte-bloc">
+                <h2>Petit-déjeuner</h2>
+                <p>Buffet de 6 h 30 à 10 h, produits locaux.</p>
+            </section>
+        </div>
+
+        <section class="carte-bloc">
+            <h2>Questions fréquentes</h2>
+            <h3>La réception est-elle ouverte toute la nuit ?</h3>
+            <p>Elle est ouverte de 7 h à 22 h. Prévenez-nous en cas d’arrivée tardive.</p>
+            <h3>Les animaux sont-ils acceptés ?</h3>
+            <p>Oui, les petits animaux sont acceptés sur demande.</p>
+        </section>
+
+        <section class="carte-bloc">
+            <h2>Formulaire de contact</h2>
+            <form class="formulaire" action="#" method="post">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="courriel">E-mail</label>
+                <input type="email" id="courriel" name="courriel" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit" class="bouton bouton-envoyer">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pied">
+        <div class="conteneur">
+            <span>SCH Hôtel, Bourg-en-Bresse · 04 65 71 00 00</span>
+            <a href="infos-pratiques.html">Nous contacter</a>
+            <span><a href="#">Facebook</a> · <a href="#">Instagram</a></span>
+            <a href="mentions-legales.html">Mentions légales</a>
+        </div>
+    </footer>
+
+</body>
+</html>
