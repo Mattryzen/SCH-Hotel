@@ -1,0 +1,260 @@
+:root {
+    --bleu-nuit: #1B2A41;      /* principale */
+    --jaune-sombre: #B8912F;   /* secondaire */
+    --bordeaux: #6B2D3C;       /* tertiaire */
+    --ivoire: #F7F4EC;         /* fond */
+    --sable: #E6DCC3;          /* bordures */
+    --gris-ardoise: #4A5363;   /* texte secondaire */
+    --blanc: #FFFFFF;
+
+    --police-titres: "High Tower Text", "Sorts Mill Goudy", Georgia, serif;
+    --police-texte: "Source Sans 3", Arial, sans-serif;
+
+    --espace: 16px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--ivoire);
+    color: var(--gris-ardoise);
+    font-family: var(--police-texte);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: var(--bleu-nuit);
+    font-family: var(--police-titres);
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.35rem; margin-bottom: 8px; }
+h3 { font-size: 1.1rem; margin-top: var(--espace); }
+
+a { color: inherit; }
+a:hover { color: var(--bordeaux); }
+
+address { font-style: normal; }
+
+.conteneur {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: var(--espace);
+}
+
+.entete {
+    background: var(--blanc);
+    border-bottom: 1px solid var(--sable);
+}
+
+.entete .conteneur {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--espace);
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: var(--bleu-nuit);
+}
+
+.logo-losange {
+    display: grid;
+    grid-template-columns: 15px 15px;
+    grid-template-rows: 15px 15px;
+    gap: 3px;
+    transform: rotate(45deg);
+    margin: 0 6px;
+}
+
+.logo-losange span { background: var(--bleu-nuit); }
+.logo-losange span:first-child { background: var(--jaune-sombre); }
+
+.logo-texte {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+    font-size: 0.6rem;
+    letter-spacing: 2px;
+}
+
+.logo-nom {
+    font-family: var(--police-titres);
+    font-size: 1.7rem;
+}
+
+.logo-etoiles { color: var(--jaune-sombre); }
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a { text-decoration: none; }
+
+
+.menu a.actif {
+    color: var(--bordeaux);
+    border-bottom: 2px solid var(--jaune-sombre);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.langue, .bouton-menu {
+    border: 1px solid var(--sable);
+    padding: 6px 12px;
+}
+
+.case-menu, .bouton-menu { display: none; }
+
+.bouton {
+    display: inline-block;
+    border: none;
+    padding: 10px 22px;
+    font: 600 1rem var(--police-texte);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.bouton-reserver {
+    background: var(--jaune-sombre);
+    color: var(--bleu-nuit);
+}
+
+.bouton-envoyer {
+    background: var(--bleu-nuit);
+    color: var(--ivoire);
+}
+
+.bouton:hover {
+    background: var(--bordeaux);
+    color: var(--ivoire);
+}
+
+.contenu {
+    display: grid;
+    gap: var(--espace);
+}
+
+.carte-bloc {
+    background: var(--blanc);
+    border: 1px solid var(--sable);
+    padding: 20px;
+}
+
+.ligne-adresse {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: var(--espace);
+}
+
+.plan {
+    width: 100%;
+    height: 100%;
+    min-height: 220px;
+    border: 1px solid var(--sable);
+}
+
+.ligne-services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--espace);
+}
+
+.ligne-services .carte-bloc {
+    border-top: 3px solid var(--jaune-sombre);
+}
+
+.formulaire label {
+    display: block;
+    margin: 12px 0 4px;
+}
+
+.formulaire input,
+.formulaire textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--sable);
+    font: inherit;
+}
+
+.formulaire .bouton { margin-top: var(--espace); }
+
+.pied {
+    background: var(--bleu-nuit);
+    color: var(--ivoire);
+    margin-top: var(--espace);
+}
+
+.pied .conteneur {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--espace);
+}
+
+.pied a:hover { color: var(--jaune-sombre); }
+
+
+@media (max-width: 800px) {
+    body { padding-bottom: 76px; }
+
+    .bouton-menu {
+        display: block;
+        cursor: pointer;
+    }
+
+    .case-menu {
+        display: block;
+        position: absolute;
+        opacity: 0;
+    }
+
+    .case-menu:focus-visible ~ .actions .bouton-menu {
+        outline: 2px solid var(--bordeaux);
+    }
+
+    .menu {
+        display: none;
+        order: 1;
+        width: 100%;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .case-menu:checked ~ .menu { display: flex; }
+
+    .menu a.actif { align-self: flex-start; }
+
+    .actions .bouton-reserver {
+        position: fixed;
+        left: var(--espace);
+        right: var(--espace);
+        bottom: var(--espace);
+        text-align: center;
+        z-index: 10;
+    }
+
+    .ligne-adresse,
+    .ligne-services {
+        grid-template-columns: 1fr;
+    }
+}
