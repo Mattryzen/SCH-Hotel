@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation - Hôtel SCH</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="../images/logo/logo.png" type="image/png">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <input type="checkbox" id="menu-check" class="menu-check">
+        
+        <a href="../index.html">
+        <picture>
+            <source media="(max-width: 900px)" srcset="../images/logo/logo1.png">
+            <img src="../images/logo/logo-transparent.png" alt="Logo de l'hôtel SCH" class="logo">
+        </picture>
+        </a>
+      
+        <nav>
+            <ul class="navbar-menu">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="chambres.html">Chambres</a></li>
+                <li><a href="infos-pratiques.html">Infos & contact</a></li>
+                <li><a href="activites.html">Découvrir Bourg</a></li>
+                <li><a href="avis.html">Avis</a></li>
+            </ul>
+        </nav>
+
+        <div class="navbar-actions">
+            <details class="langue">
+                <summary>FR</summary>
+                <div class="langue-liste">
+                    <a href="#">Français</a>
+                    <a href="#">English</a>
+                    <a href="#">Deutsch</a>
+                </div>
+            </details>
+
+            <label for="menu-check" class="menu-btn">Menu</label>
+            <a href="reservations.html" class="btn-reserver">Réserver</a>
+        </div>
+    </header>
+
+    <div class="cote">
+        <main class="réservation">
+            <div class="InformationReservation">
+                <h1>Réservation</h1>
+
+                <form>
+                    <div class="form">
+                        <label for="date-arrivee">Date d'arrivée</label>
+                        <input type="date" id="date-arrivee" name="date-arrivee" required />
+                    </div>
+
+                    <div class="form">
+                        <label for="date-depart">Date de départ</label>
+                        <input type="date" id="date-depart" name="date-depart" required />
+                    </div>
+
+                    <div class="form">
+                        <label for="chambre">Chambre</label>
+                        <input type="number" id="chambre" name="chambre" min="1" max="10" required />
+                    </div>
+
+                    <div class="form">
+                        <label for="personnes">Nombre de personnes</label>
+                        <input type="number" id="personnes" name="personnes" min="1" max="10" required />
+                    </div>
+
+                    <div class="form">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" required minlength="2" maxlength="50" />
+                    </div>
+
+                    <div class="form">
+                        <label for="mail">Email</label>
+                        <input type="email" id="mail" name="mail" required />
+                    </div>
+
+                    <div class="form">
+                        <label for="tel">Téléphone</label>
+                        <input type="tel" id="tel" name="tel" required minlength="8" maxlength="18" />
+                    </div>
+
+                    <button type="submit">Envoyer !</button>
+                </form>
+            </div>
+        </main>
+
+        <aside class="Recapitulatif">
+            <h2>Récapitulatif</h2>
+            <p>Dates : -</p>
+            <p>Chambre : -</p>
+            <p>Personnes : -</p>
+            <p class="total">Total TTC : 0 €</p>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.</p>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-col">
+            <h2>Coordonnées</h2>
+            <address>Rue de l'Hôtel, 01000 Bourg-en-Bresse</address>
+            <a href="Hôtel.SCH@monsite.fr">
+                Hôtem.SCH@monsite.fr
+            </a>
+            <br>
+            <a href="tel:+33*********">
+                +33 * ** ** ** **
+            </a>
+            <br>
+        </div>
+
+        <div class="footer-col">
+            <h2>Suivez-nous</h2>
+            <div class="reseaux-sociaux">
+                <a href="https://www.instagram.com">
+                    <img src="../images/logo/instagram.png" alt="Instagram">
+                </a>    
+                <a href="https://www.facebook.com">
+                    <img src="../images/logo/facebook.png" alt="Facebook">
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h2>Informations</h2>
+            <p>&copy; 2027 - Armin NIKDEL. 
+                <br>Tous droits réservés.
+                <br>Projet universitaire réalisé dans le cadre de l'IUT Lyon 1 Claude Bernard.</p>
+                <p>Pour plus d'informations, veuillez consulter les </p>
+                <a href="mentions-legales.html">Mentions légales</a>.
+        </div>
+    </footer>
+
+</body>
+
+</html>
