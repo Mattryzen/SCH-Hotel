@@ -724,4 +724,98 @@ article p {
         border-bottom: 0; 
     }
 }
+
+/********réservation*******/
+
+/***Version pc***/
+.cote {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px;
+}
+
+.cote main,
+.cote aside {
+    padding: 30px;
+    box-sizing: border-box;
+    border: 2px solid #C8923A;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.cote main {
+    flex: 4;
+    background: #8FB09B;
+}
+
+.cote aside {
+    flex: 2;
+    background: #A84B2A;
+}
+
+.cote main:hover,
+.cote aside:hover {
+    transform: scale(1.01);
+}
+
+.InformationReservation h1,
+.Recapitulatif h2 {
+    margin: 20px 0;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.Recapitulatif h2,
+.Recapitulatif p {
+    color: #fff;
+    text-align: center;
+}
+
+.Recapitulatif p {
+    margin: 10px 0;
+}
+
+/* formulaire */
+.form input,
+.form select,
+.form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 2px solid #A84B2A;
+    border-radius: 8px;
+}
+
+.cote form button {
+    display: block;
+    padding: 12px 30px;
+    margin: 20px auto;
+    background: #A84B2A;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cote form button:hover {
+    background: #C8923A;
+}
+
+/* Version mobile */
+@media (max-width: 768px) {
+    .cote {
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    .cote main,
+    .cote aside {
+        flex: none;
+        width: 100%;
+        padding: 16px;
+    }
+}
 /**********************************************************Armin**********************************************************/
