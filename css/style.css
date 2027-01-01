@@ -258,3 +258,469 @@ address { font-style: normal; }
         grid-template-columns: 1fr;
     }
 }
+
+
+
+
+/**********************************************************Armin**********************************************************/
+/********Activité*******/
+/***Version pc***/
+/*menu*/
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 24px;
+    background: #1F3B4D;
+    border: 2px solid #C8923A;
+}
+
+.logo {
+    display: flex;
+    height: 56px;
+}
+
+.navbar a{
+    color: #F7F2E9;
+    text-decoration: none;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.langue {
+    position: relative;
+    border: 3px;
+    border-radius: 5px;
+    padding: 5px 18px;
+    background: #8FB09B;
+    cursor: pointer;
+}
+
+.langue-liste {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 10;
+    background: #1F3B4D;
+    border: 1px solid #C8923A;
+    border-radius: 5px;
+}
+
+.langue summary {
+    list-style: none;
+    color: #F7F2E9;
+    cursor: pointer;
+}
+
+.menu-check {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;   
+}   
+
+.menu-btn {
+    display: none;
+    color: #F7F2E9;
+    cursor: pointer;
+}
+
+.langue-liste a:hover{
+    background: #C8923A;
+}
+
+.langue-liste a {
+    display: block;
+    padding: 8px 14px;
+}
+
+.btn-reserver {
+    background: #A84B2A;
+    border: 3px;
+    border-radius: 5px;
+    padding: 6px 22px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.navbar .btn-reserver:hover {
+    background: #C8923A;
+    color:#1F3B4D;
+}
+
+/*photo et titre*/
+main {
+    padding: 16px 24px;
+}
+
+.banniere {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+}
+
+.photo {
+    position: absolute;
+    inset: 0;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+.banniere h1 {
+    position: relative;
+    margin: 0;
+    font-size: 48px;
+    text-align: center;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.banniere .photo p {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    margin: 0;
+    padding: 2px 8px;
+    background: black;
+    color: #fff;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+.banniere .photo img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+/*agenda*/
+
+.agenda {
+    display: block;
+    padding-top: 12px;
+    h3{
+        font-weight: bold;
+    }
+    h2{
+        font-weight: bold;
+        padding-top: 20px;
+        padding-bottom: 15px;
+    }
+    margin: 10px;
+}
+
+.agenda-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.agenda-date {
+    flex: 0 0 64px;
+    padding: 6px 4px;
+    border: 0;
+    background: #C8923A;
+    color: #1F3B4D;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.agenda-content {
+    flex:1;
+    padding: 12px;
+    border-radius: 8px; 
+    border: 2px solid #C8923A;
+    background: #1F3B4D;
+    color:#fff;
+}
+
+.agenda-content h3,
+.agenda-content p {
+    color: #fff;
+    margin: 0;
+}
+
+.agenda-content h3 {
+    margin-bottom: 6px;
+}
+
+/*À visiter*/
+.visiter {
+    margin: 20px;
+    display: block;
+    padding-top: 20px;
+    h2{
+        font-weight: bold;
+    }
+    article{
+        border: 2px solid #C8923A;
+        border-radius: 8px;
+        background: #1F3B4D;
+        padding: 10px;
+        p{
+            color: #fff;
+        }
+        h3{
+            color: #fff;
+            font-weight: bold;
+        }
+    }
+    a{
+        color: #fff;
+    }
+}
+
+.visiter-liste {
+    display: flex;
+    gap: 20px;
+}
+
+article img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+article img:hover {
+    transform: scale(1.03);
+    transition: transform 0.3s ease;
+}
+
+article p {
+    font-size: 12px;
+    margin-top: 4px;
+    margin-bottom: 8px;
+}
+
+.bouton {
+    margin-top: 8px;
+    background: #A84B2A;
+    color: #1F3B4D;
+    border: 3px;
+    border-radius: 5px;
+    padding: 6px 22px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.bouton:hover {
+    background: #C8923A;
+    color:black
+}
+
+/*footer*/
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 30px;
+    background-color: #1F3B4D;
+    color: #fff;
+    h2{
+        color: #fff;
+        font-weight: bold;
+    }
+    border:2px solid #C8923A;
+}
+
+.footer-col {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-col h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.footer-col p,
+.footer-col address {
+    margin: 0;
+}
+
+.reseaux-sociaux {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.reseaux-sociaux img {
+    width: 32px;
+    height: 32px;
+}
+
+
+/***Version mobile***/
+@media (max-width: 900px) {
+    /*menu*/
+    .navbar { padding: 8px 12px; gap: 8px; }
+    .logo { height: 52px; }
+    .navbar-actions { gap: 8px; }
+
+    .langue,
+    .menu-btn {
+        display: block;
+        padding: 10px 14px;
+        border: 1px solid #C8923A;
+        border-radius: 5px;
+        background: #1F3B4D;
+    }
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #1F3B4D;
+        border-bottom: 2px solid #C8923A;
+    }
+    .menu-check:checked ~ nav { 
+        display: block; 
+    }
+    .navbar-menu { 
+        flex-direction: column; gap: 0; 
+    }
+    .navbar-menu a { 
+        display: block; padding: 14px 20px; 
+    }
+
+    /*bouton réserver*/
+    .btn-reserver {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 16px;
+        border-radius: 0;
+        text-align: center;
+        font-weight: bold;
+    }
+    body { 
+        padding-bottom: 60px; 
+    }
+
+    main { 
+        padding: 12px; 
+    }
+
+    /* Bannière */
+    .banniere { 
+        height: 240px; 
+    }
+
+    .banniere h1 { 
+        font-size: 32px; 
+        padding: 4px 12px; 
+    }
+
+    /* Agenda*/
+    .agenda, .visiter { 
+        margin: 10px 0; 
+    }
+
+    .agenda {
+        padding: 16px;
+        background: #1F3B4D;
+        border: 2px solid #C8923A;
+        border-radius: 8px;
+    }
+    .agenda h2 {
+        margin: 0;
+        padding: 0 0 8px;
+        color: #fff;
+    }
+
+    .agenda-item {
+        gap: 12px;
+        margin: 0;
+        padding: 12px 0;
+        border-bottom: 1px solid #C8923A;
+    }
+
+    .agenda-item:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+    }
+
+    .agenda-date {
+        flex: 0 0 64px;
+        padding: 6px 4px;
+        border: 0;
+        background: #C8923A;
+        color: #1F3B4D;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    .agenda-content {
+        padding: 0;
+        border: 0;
+        background: none;
+    }
+    
+    .agenda-content h3 { 
+        font-size: 16px; 
+    }
+    
+    .agenda-content p { 
+        font-size: 14px; 
+    }
+    
+    /*visiter*/
+    .visiter-liste { 
+        flex-direction: column; 
+        gap: 12px; 
+    }
+
+    .visiter article img { 
+        height: 200px; 
+    }
+
+    /* footer*/
+    .footer { 
+        flex-direction: column; 
+    }
+    
+    .footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 16px;
+    }
+
+    .footer-col {
+        flex: none;
+        padding: 20px 0;
+        border-bottom: 1px solid #C8923A;
+    }
+
+    .footer-col:last-child { 
+        border-bottom: 0; 
+    }
+}
+/**********************************************************Armin**********************************************************/
